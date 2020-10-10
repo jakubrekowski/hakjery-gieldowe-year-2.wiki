@@ -6,7 +6,8 @@ W tym wiki znajduje się dokumentacja projektu.
 - [ReadData](https://github.com/jakubrekowski/hakjery-gieldowe-year-2/wiki/ReadData)
 - [ROC](https://github.com/jakubrekowski/hakjery-gieldowe-year-2/wiki/ROC)
 - [RSI](https://github.com/jakubrekowski/hakjery-gieldowe-year-2/wiki/RSI)
-- [Wskaźniki](https://github.com/jakubrekowski/hakjery-gieldowe-year-2/wiki/wskazniki)
+
+## [Wskaźniki](https://github.com/jakubrekowski/hakjery-gieldowe-year-2/wiki/wskazniki)
 
 ## Wymagania
 - `openjdk-15` *inne wersje nie testowane
