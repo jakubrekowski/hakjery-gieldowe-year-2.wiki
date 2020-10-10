@@ -1,4 +1,3 @@
-# ReadData
 Klasa pobierająca dane z Giełdy Papierów Wartościowych.
 [Kod źródłowy](https://github.com/jakubrekowski/hakjery-gieldowe-year-2/blob/master/src/ReadData.java).
 
