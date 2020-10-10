@@ -5,5 +5,5 @@ W tym wiki znajduje się dokumentacja projektu.
 - [ReadData](https://github.com/jakubrekowski/hakjery-gieldowe-year-2/wiki/ReadData)
 
 ## Wymagania
-- `openjdk-15`
+- `openjdk-15` *inne wersje nie testowane
 - `jsoup ^1.13.1`
