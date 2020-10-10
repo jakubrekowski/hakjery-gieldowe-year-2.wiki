@@ -1,0 +1,1 @@
+Klasa główna zawierająca funkcję [`main()`](https://github.com/jakubrekowski/hakjery-gieldowe-year-2/blob/master/src/Exchenge.java#L2). Wywoływane są w niej wszystkie agenty. [Kod źródłowy](https://github.com/jakubrekowski/hakjery-gieldowe-year-2/blob/master/src/Exchenge.java)
